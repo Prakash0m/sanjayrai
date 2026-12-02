@@ -9,6 +9,7 @@ import { WhatsAppIcon } from '../components/Icons';
 import { SEO } from '../components/SEO';
 
 export const Home: React.FC = () => {
+  const [bioExpanded, setBioExpanded] = useState(false);
   const [statementExpanded, setStatementExpanded] = useState(false);
   const [selectedDiscipline, setSelectedDiscipline] = useState<'ALL' | 'SKETCH' | 'PAINTING' | 'SCULPTURE'>('ALL');
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -17,10 +18,10 @@ export const Home: React.FC = () => {
   const filteredStudies = selectedDiscipline === 'ALL'
     ? sketchPaintingSculptureArtworks
     : selectedDiscipline === 'SKETCH'
-    ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'SKETCH & INK' || a.category === 'STUDIES & CHARCOAL')
-    : selectedDiscipline === 'PAINTING'
-    ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'CANVAS & OIL')
-    : sketchPaintingSculptureArtworks.filter((a) => a.category === 'SCULPTURE');
+      ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'SKETCH & INK' || a.category === 'STUDIES & CHARCOAL')
+      : selectedDiscipline === 'PAINTING'
+        ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'CANVAS & OIL')
+        : sketchPaintingSculptureArtworks.filter((a) => a.category === 'SCULPTURE');
 
   const handleCardClick = (artwork: Artwork) => {
     const originalIndex = sketchPaintingSculptureArtworks.findIndex((a) => a.id === artwork.id);
@@ -36,7 +37,7 @@ export const Home: React.FC = () => {
         keywords="Sanjay Rai, Sanjay Rai Bantawa, Nepali Sculptor, Nepali Artist, Lalitpur Artist, Imadol Art Studio, Nepal Art Council, Kirat Art, Himalayan Sculpture, Lokta Paper Art, #SanjayRai, #NepaliArt, #ContemporarySculpture, #HimalayanArt"
         canonicalPath="/"
       />
-      
+
       {/* SECTION 1: ARTIST PROFILE (Photo + Short Bio) */}
       <section className="relative pt-24 pb-12 sm:pt-36 sm:pb-24 overflow-hidden bg-gradient-to-b from-[#FAF8F5] via-white to-[#F8FBFF]">
         {/* Soft ethereal ambient gradients */}
@@ -45,39 +46,106 @@ export const Home: React.FC = () => {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
-            
+
             {/* Left Col: Artist Headline & Short Bio */}
             <div className="lg:col-span-7 space-y-5 sm:space-y-8 text-center lg:text-left">
-              
+
               {/* Large Editorial Headline */}
-              <div className="space-y-2">
+              <div className="space-y-3 sm:space-y-4">
                 <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-ink-900 leading-[1.12]">
                   SANJAY RAI <br />
                   <span className="italic font-normal text-stone-600 font-serif text-2xl sm:text-4xl md:text-5xl">(BANTAWA)</span>
                 </h1>
-                <p className="text-sm sm:text-base md:text-lg text-ink-700 max-w-xl mx-auto lg:mx-0 font-sans leading-relaxed pt-1">
-                  Pioneering modern Nepalese figurative sculpture and contemplative drawing. Transmuting Himalayan stone, high-fired clay, and hand-beaten Lokta paper into monumental poetic form for over three decades.
-                </p>
+
+                <blockquote className="relative max-w-xl mx-auto lg:mx-0 pt-1 lg:pl-4 lg:border-l-2 lg:border-sky-500/40">
+                  <p className="font-serif italic text-base sm:text-lg md:text-[19px] text-ink-700 leading-relaxed">
+                    “Art is a creative expression that emerges from the exploration and deep contemplation of emotions, thoughts, intellect, and philosophical concepts, and is transformed into meaningful artistic forms.”
+                  </p>
+                  <footer className="mt-1.5 text-[11px] sm:text-xs font-mono uppercase tracking-widest text-stone-500 font-semibold">
+                    — Sanjay Rai (Bantawa)
+                  </footer>
+                </blockquote>
               </div>
 
-              {/* Short Bio Block */}
-              <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white/90 backdrop-blur-xl border border-stone-200/80 shadow-sm space-y-3 text-left">
-                <div className="flex items-center space-x-2 text-[11px] sm:text-xs font-mono tracking-wider text-sky-700 uppercase font-semibold">
-                  <Compass className="w-3.5 h-3.5 text-sky-600 shrink-0" />
-                  <span>Curatorial Biography</span>
+              {/* Short / Expandable Curatorial Biography Block */}
+              <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white/90 backdrop-blur-xl border border-stone-200/80 shadow-sm space-y-3 text-left transition-all duration-300">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center space-x-2 text-[11px] sm:text-xs font-mono tracking-wider text-sky-700 uppercase font-semibold">
+                    <Compass className="w-3.5 h-3.5 text-sky-600 shrink-0" />
+                    <span>Curatorial Biography</span>
+                  </div>
+                  <span className="text-[10px] font-mono text-stone-400 uppercase tracking-wider">
+                    Artist Profile
+                  </span>
                 </div>
-                <p className="text-[13px] sm:text-sm text-ink-800 leading-relaxed font-sans">
-                  Born in Eastern Nepal and grounded in Kirat oral cosmology, Sanjay Rai (Bantawa) completed formative fine arts training at Lalit Kala Campus, Kathmandu. Over 30+ years of uninterrupted studio practice, his monumental granite monuments and introspective graphite life studies have been exhibited across Nepal, Japan, France, Germany, and the United States.
-                </p>
+
+                <div className="space-y-3 text-[13px] sm:text-sm text-ink-800 leading-relaxed font-sans">
+                  <h2 className="font-serif text-base sm:text-lg font-bold text-ink-900">
+                    Artist Profile – Sanjay Rai (Bantawa)
+                  </h2>
+
+                  <p>
+                    Sanjay Rai (Bantawa) is a Nepali visual artist with over 25 years of experience in painting. His artistic practice explores Nepali identity, cultural heritage, indigenous traditions, and human experiences through expressive lines, colours, and contemporary artistic forms.
+                  </p>
+
+                  {bioExpanded && (
+                    <div className="space-y-3 pt-1 animate-soft-fade text-ink-700">
+                      <p>
+                        He holds an Intermediate degree in Fine Arts (I.A.), a Bachelor of Fine Arts (B.F.A.) in Painting, a Master’s degree in Sociology (M.A.), and a Master of Fine Arts (M.F.A.) in Painting. His multidisciplinary academic background enriches his artistic exploration of society, culture, identity, and human relationships.
+                      </p>
+
+                      <p>
+                        He has visited India, Sri Lanka, Denmark, Germany, South Korea, Japan, Belgium, France, and Hong Kong.
+                      </p>
+
+                      <p>
+                        Sanjay has participated in more than 100 national and international group exhibitions and over 40 painting workshops. He has also presented several solo exhibitions, including <em className="font-serif text-ink-900">Vision 2000</em> at Bamboo Gallery, Kathmandu; <em className="font-serif text-ink-900">My Emotional Intuition</em> at Arupan Art Gallery, Kathmandu (2012 A.D.); <em className="font-serif text-ink-900">Vibes of Struggle</em> at the Nepal Academy of Fine Arts (2014 A.D.); and <em className="font-serif text-ink-900">Relationship</em> at Space Art Gallery, Hong Kong (2015 A.D.).
+                      </p>
+
+                      <p>
+                        His awards and honours include Third Prize in a poster competition organized by the Ministry of Population and Environment (1994); Second Prize in a National Art Competition (1996); Hemganga Artist Prativa Puraskar (2012); Araniko Youba Kala Puraskar, awarded by the National Youth Service Fund (2012); the Eastern Regional Fine Art Award from the Ministry of Culture, Tourism and Civil Aviation (2014); and Harkajung Chhalisobha Kirant Kala Puraskar (2022).
+                      </p>
+
+                      <p>
+                        He served as a lecturer at the Fine Arts College, Tribhuvan University, from 2014 to 2023 A.D.
+                      </p>
+
+                      <p>
+                        He served as a board member of the Artist Society of Nepal from 2004 to 2007 and the Kirant Artist Society–Nepal from 2009 to 2014. He also served as Head of the Painting Department and a council member of the Nepal Academy of Fine Arts, Naxal, Kathmandu.
+                      </p>
+
+                      <p>
+                        In addition to his painting practice, Sanjay Rai (Bantawa) is the author of the book <em className="font-serif text-ink-900">Bahuayamik Byaktitwo: Manuj Babu Mishra</em> (2022).
+                      </p>
+
+                      <p>
+                        As a contemporary Nepali artist, Sanjay continues to explore the relationship between cultural memory, indigenous identity, and contemporary artistic expression through his painting practice.
+                      </p>
+                    </div>
+                  )}
+                </div>
+
+                {/* Read More / Show Less Toggle */}
+                <div className="pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setBioExpanded(!bioExpanded)}
+                    className="inline-flex items-center space-x-1.5 text-xs font-mono font-semibold uppercase tracking-wider text-sky-700 hover:text-sky-900 transition-colors cursor-pointer"
+                  >
+                    <span>{bioExpanded ? 'Show Less' : 'Read More'}</span>
+                    {bioExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                  </button>
+                </div>
+
                 <div className="flex flex-wrap gap-2 pt-2.5 border-t border-stone-100">
                   <span className="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200/70 text-[11px] sm:text-xs font-mono text-stone-700 font-medium">
-                    • 30+ Years Practice
+                    • 25+ Years Experience
                   </span>
                   <span className="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200/70 text-[11px] sm:text-xs font-mono text-stone-700 font-medium">
-                    • 500+ Documented Works
+                    • 100+ Group Exhibitions
                   </span>
                   <span className="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200/70 text-[11px] sm:text-xs font-mono text-stone-700 font-medium">
-                    • 42+ Exhibitions
+                    • 40+ Workshops
                   </span>
                 </div>
               </div>
@@ -187,10 +255,9 @@ export const Home: React.FC = () => {
 
           {/* ── Body Text — Adaptive Reader: Collapsible on Mobile, Full 2-col on Desktop ── */}
           <div className="relative">
-            <div 
-              className={`columns-1 lg:columns-2 gap-8 lg:gap-12 text-sm sm:text-[15px] text-ink-700 leading-relaxed sm:leading-[1.85] font-sans space-y-4 sm:space-y-5 [column-rule:1px_solid_#e7e5e4] ${
-                !statementExpanded ? 'max-h-[300px] lg:max-h-none overflow-hidden' : ''
-              }`}
+            <div
+              className={`columns-1 lg:columns-2 gap-8 lg:gap-12 text-sm sm:text-[15px] text-ink-700 leading-relaxed sm:leading-[1.85] font-sans space-y-4 sm:space-y-5 [column-rule:1px_solid_#e7e5e4] ${!statementExpanded ? 'max-h-[300px] lg:max-h-none overflow-hidden' : ''
+                }`}
             >
 
               {/* Para 1 — drop cap */}
@@ -253,12 +320,12 @@ export const Home: React.FC = () => {
       {/* SECTION 3: ACADEMY STUDY (Text + 2 Image Boxes) */}
       <section className="py-14 sm:py-20 md:py-28 relative bg-[#FAF8F5] border-t border-stone-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-            
+
             {/* Left Col: 2 Image Boxes of Academic Life Studies */}
             <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6 order-2 lg:order-1">
-              
+
               {/* Image Box 1: Anatomical Écorché */}
               <div className="group rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col">
                 <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#FAF8F5] mb-3">
@@ -361,7 +428,7 @@ export const Home: React.FC = () => {
       {/* SECTION 4: SKETCH / PAINTING / SCULPTURE (Foundational 11 Studies Archive) */}
       <section id="sketch-painting-sculpture" className="py-20 md:py-32 relative bg-white border-t border-stone-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
             <div>
@@ -398,11 +465,10 @@ export const Home: React.FC = () => {
                 <button
                   key={tab.id}
                   onClick={() => setSelectedDiscipline(tab.id)}
-                  className={`px-4 py-2 rounded-full text-xs font-mono font-medium tracking-wide uppercase transition-all cursor-pointer ${
-                    isSelected
+                  className={`px-4 py-2 rounded-full text-xs font-mono font-medium tracking-wide uppercase transition-all cursor-pointer ${isSelected
                       ? 'bg-ink-900 text-white shadow-sm'
                       : 'bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-200/60'
-                  }`}
+                    }`}
                 >
                   <span>{tab.label}</span>
                   <span className={`ml-1.5 text-[10px] ${isSelected ? 'text-stone-300' : 'text-stone-400'}`}>
