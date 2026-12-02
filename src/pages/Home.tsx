@@ -193,7 +193,7 @@ export const Home: React.FC = () => {
                   {/* Photo Frame: Exact same size, full uncropped view of artist */}
                   <div className="relative w-full aspect-[9/14] sm:aspect-[9/13.5] rounded-2xl overflow-hidden bg-[#F5F2ED] flex items-center justify-center p-2.5">
                     <SmartImage
-                      src="/images/artist/portrait.jpg"
+                      src="/images/artist/sanjay-rai-studio.jpg"
                       alt="Sanjay Rai (Bantawa) in studio Imadol, Lalitpur"
                       objectFit="cover"
                       className="w-full h-full flex items-center justify-center bg-transparent rounded-xl"
