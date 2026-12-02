@@ -190,14 +190,14 @@ export const Home: React.FC = () => {
                 <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-sky-200/50 via-white to-amber-100/40 blur-xl -z-10" />
 
                 <div className="relative rounded-3xl overflow-hidden bg-white shadow-2xl border border-stone-200/70 p-3 sm:p-4 flex flex-col">
-                  {/* Photo Frame: Full uncropped view, zero cut-off */}
+                  {/* Photo Frame: Exact same size, full uncropped view of artist */}
                   <div className="relative w-full aspect-[9/14] sm:aspect-[9/13.5] rounded-2xl overflow-hidden bg-[#F5F2ED] flex items-center justify-center p-2.5">
                     <SmartImage
                       src="/images/artist/portrait.jpg"
                       alt="Sanjay Rai (Bantawa) in studio Imadol, Lalitpur"
-                      objectFit="contain"
-                      className="w-full h-full flex items-center justify-center bg-transparent"
-                      imgClassName="object-contain w-full h-full filter drop-shadow-xs"
+                      objectFit="cover"
+                      className="w-full h-full flex items-center justify-center bg-transparent rounded-xl"
+                      imgClassName="object-cover object-center w-full h-full filter drop-shadow-xs"
                       priority={true}
                     />
                   </div>
@@ -211,7 +211,7 @@ export const Home: React.FC = () => {
                       Sanjay Rai (Bantawa)
                     </h3>
                     <p className="text-xs text-stone-500 font-sans">
-                      Contemporary Sculptor &amp; Thinker · Imadol, Lalitpur Studio
+                      Contemporary Visual Artist · Imadol, Lalitpur Studio
                     </p>
                   </div>
                 </div>
