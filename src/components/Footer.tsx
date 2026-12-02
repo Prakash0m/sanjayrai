@@ -12,12 +12,12 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-[#0B0F17] text-white pt-16 pb-12 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Main Footer Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-white/10">
-          
+
           {/* Brand Col */}
-          <div className="lg:col-span-4 space-y-4">
+          <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 rounded-full overflow-hidden ring-2 ring-white/20 shadow-sm flex-shrink-0 bg-stone-900">
                 <img
@@ -83,7 +83,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Quick Links: Exactly 5 main navigation items */}
-          <div className="lg:col-span-2 space-y-3">
+          <div className="lg:col-span-3 space-y-3">
             <h5 className="text-xs font-mono uppercase tracking-widest text-stone-400">
               Navigation
             </h5>
@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Studio & Location */}
-          <div className="lg:col-span-3 space-y-3">
+          <div className="lg:col-span-4 space-y-3">
             <h5 className="text-xs font-mono uppercase tracking-widest text-stone-400">
               Studio &amp; Archive
             </h5>
@@ -157,20 +157,6 @@ export const Footer: React.FC = () => {
             <p className="text-[11px] text-stone-500 font-sans italic pt-1">
               Visits by prior curatorial appointment only.
             </p>
-          </div>
-
-          {/* Institutional Services */}
-          <div className="lg:col-span-3 space-y-3">
-            <h5 className="text-xs font-mono uppercase tracking-widest text-stone-400">
-              Institutional Services
-            </h5>
-            <ul className="space-y-2 text-xs text-stone-300 font-sans">
-              <li>• Museum &amp; Biennial Exhibition Loans</li>
-              <li>• Public Monument Commissions</li>
-              <li>• Private Collection Acquisitions</li>
-              <li>• Academic Monograph Licensing</li>
-              <li>• Archival Authentication Certificates</li>
-            </ul>
           </div>
 
         </div>
