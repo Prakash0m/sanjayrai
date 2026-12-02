@@ -93,7 +93,7 @@ export const OriginalWorks: React.FC = () => {
             Looking for Sanjay Rai's archival life studies, ink drawings, and sculptural studies (1996–2001)?
           </p>
           <Link
-            to="/#sketch-painting-sculpture"
+            to="/#academy-study"
             className="inline-flex items-center space-x-1.5 px-4 py-2 rounded-full bg-stone-100 hover:bg-stone-200 text-ink-900 font-semibold text-[11px] uppercase tracking-wider shrink-0 transition-colors"
           >
             <span>View 11 Studies on Home Page</span>
@@ -108,11 +108,11 @@ export const OriginalWorks: React.FC = () => {
               Archival Sketches &amp; Sculptural Studies
             </h3>
             <p className="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed">
-              Sanjay Rai's archival sketches, life drawings, and sculptural maquettes are curated in the <strong>Sketch · Painting · Sculpture</strong> collection on the Home page.
+              Sanjay Rai's archival sketches, life drawings, and sculptural maquettes are curated in the <strong>Academy Study &amp; Formative Practice</strong> collection on the Home page.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link
-                to="/#sketch-painting-sculpture"
+                to="/#academy-study"
                 className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-ink-900 text-white text-xs font-semibold uppercase tracking-wider hover:bg-black transition-colors"
               >
                 <span>View on Home Page</span>

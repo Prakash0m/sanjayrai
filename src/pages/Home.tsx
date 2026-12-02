@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Compass, ChevronDown, ChevronUp, Quote, Eye } from 'lucide-react';
+import { ArrowRight, Compass, ChevronDown, ChevronUp, Quote } from 'lucide-react';
 import { SmartImage } from '../components/SmartImage';
 import { ImageLightbox } from '../components/ImageLightbox';
 import { sketchPaintingSculptureArtworks, Artwork } from '../data/portfolio';
@@ -11,22 +11,26 @@ import { SEO } from '../components/SEO';
 export const Home: React.FC = () => {
   const [bioExpanded, setBioExpanded] = useState(false);
   const [statementExpanded, setStatementExpanded] = useState(false);
-  const [selectedDiscipline, setSelectedDiscipline] = useState<'ALL' | 'SKETCH' | 'PAINTING' | 'SCULPTURE'>('ALL');
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [activeArtworkIndex, setActiveArtworkIndex] = useState(0);
 
-  const filteredStudies = selectedDiscipline === 'ALL'
-    ? sketchPaintingSculptureArtworks
-    : selectedDiscipline === 'SKETCH'
-      ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'SKETCH & INK' || a.category === 'STUDIES & CHARCOAL')
-      : selectedDiscipline === 'PAINTING'
-        ? sketchPaintingSculptureArtworks.filter((a) => a.category === 'CANVAS & OIL')
-        : sketchPaintingSculptureArtworks.filter((a) => a.category === 'SCULPTURE');
+  // Remaining 9 studies (art-2 & art-10 are featured beside the Academy Study text)
+  const additionalStudies = sketchPaintingSculptureArtworks.filter(
+    (art) => art.id !== 'art-2' && art.id !== 'art-10'
+  );
 
   const handleCardClick = (artwork: Artwork) => {
     const originalIndex = sketchPaintingSculptureArtworks.findIndex((a) => a.id === artwork.id);
     setActiveArtworkIndex(originalIndex !== -1 ? originalIndex : 0);
     setLightboxOpen(true);
+  };
+
+  const handleCardById = (id: string) => {
+    const idx = sketchPaintingSculptureArtworks.findIndex((a) => a.id === id);
+    if (idx !== -1) {
+      setActiveArtworkIndex(idx);
+      setLightboxOpen(true);
+    }
   };
 
   return (
@@ -205,7 +209,7 @@ export const Home: React.FC = () => {
                   {/* Clean Editorial Caption (Outside photo area so zero obstruction) */}
                   <div className="pt-3 pb-1 px-1 flex flex-col space-y-1 text-left">
                     <div className="flex items-center justify-end">
-                      <span className="text-[10px] font-mono text-stone-400">1994 – 2024</span>
+                      <span className="text-[10px] font-mono text-stone-400"></span>
                     </div>
                     <h3 className="font-serif text-lg sm:text-xl font-bold text-ink-900 leading-tight">
                       Sanjay Rai (Bantawa)
@@ -317,17 +321,20 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 3: ACADEMY STUDY (Text + 2 Image Boxes) */}
-      <section className="py-14 sm:py-20 md:py-28 relative bg-[#FAF8F5] border-t border-stone-200/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* SECTION 3: ACADEMY STUDY & FORMATIVE PRACTICE (All 11 Archival Studies in Unified Card Style) */}
+      <section id="academy-study" className="py-14 sm:py-20 md:py-28 relative bg-[#FAF8F5] border-t border-stone-200/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
-            {/* Left Col: 2 Image Boxes of Academic Life Studies */}
+            {/* Left Col: 2 Featured Image Boxes of Academic Life Studies */}
             <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6 order-2 lg:order-1">
 
               {/* Image Box 1: Anatomical Écorché */}
-              <div className="group rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col">
+              <div
+                onClick={() => handleCardById('art-2')}
+                className="group cursor-pointer rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col"
+              >
                 <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#FAF8F5] mb-3">
                   <SmartImage
                     src="/images/artworks/anatomical-study-1998.jpg"
@@ -344,13 +351,16 @@ export const Home: React.FC = () => {
                     Anatomical Écorché
                   </h4>
                   <p className="text-[11px] text-stone-500 font-sans">
-                    Ink line & cross-hatch drawing · Musculoskeletal kinetic tension study.
+                    Ink line &amp; cross-hatch drawing · Musculoskeletal kinetic tension study.
                   </p>
                 </div>
               </div>
 
               {/* Image Box 2: Academic Seated Figure in Light */}
-              <div className="group rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col sm:-translate-y-6">
+              <div
+                onClick={() => handleCardById('art-10')}
+                className="group cursor-pointer rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col sm:-translate-y-6"
+              >
                 <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#FAF8F5] mb-3">
                   <SmartImage
                     src="/images/artworks/seated-figure-1996.jpg"
@@ -367,7 +377,7 @@ export const Home: React.FC = () => {
                     Academic Seated Figure
                   </h4>
                   <p className="text-[11px] text-stone-500 font-sans">
-                    Graphite pencil on paper · Exact foreshortening & atmospheric illumination.
+                    Graphite pencil on paper · Exact foreshortening &amp; atmospheric illumination.
                   </p>
                 </div>
               </div>
@@ -377,43 +387,28 @@ export const Home: React.FC = () => {
             {/* Right Col: Academy Study Text */}
             <div className="lg:col-span-6 space-y-6 order-1 lg:order-2">
               <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-ink-900 tracking-tight leading-tight">
-                Academy Study & Formative Practice
+                Academy Study &amp; Formative Practice
               </h2>
 
               <p className="text-base text-ink-700 leading-relaxed font-sans">
                 Before Sanjay Rai embarked upon monumental stone carving, his visual vocabulary was forged through relentless academic study. In the studios of Lalit Kala Campus during the mid-1990s, the artist executed hundreds of fastidious anatomical écorchés, life drawings, and tonal chiaroscuro exercises.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div className="p-4 rounded-2xl bg-white border border-stone-200/70 space-y-1">
-                  <div className="text-xs font-mono font-bold text-sky-700 uppercase">
-                    Anatomical Mastery
-                  </div>
-                  <p className="text-xs text-ink-600">
-                    Understanding skeletal leverage and muscle articulation to ensure sculptural weight is authentic and grounded.
-                  </p>
+              <div className="p-4 rounded-2xl bg-white border border-stone-200/70 space-y-1">
+                <div className="text-xs font-mono font-bold text-sky-700 uppercase">
+                  Anatomical Mastery
                 </div>
-
-                <div className="p-4 rounded-2xl bg-white border border-stone-200/70 space-y-1">
-                  <div className="text-xs font-mono font-bold text-sky-700 uppercase">
-                    Lokta Paper Exploration
-                  </div>
-                  <p className="text-xs text-ink-600">
-                    Pioneering ink and graphite work on high-altitude Daphne bark paper, achieving rich organic tooth and texture.
-                  </p>
-                </div>
+                <p className="text-xs text-ink-600">
+                  Understanding skeletal leverage and muscle articulation to ensure sculptural weight is authentic and grounded.
+                </p>
               </div>
-
-              <p className="text-xs sm:text-sm text-ink-600 leading-relaxed font-sans">
-                This academic foundation allowed the artist to transition seamlessly from two-dimensional drawing to three-dimensional public monuments—each carved form carrying the precise structural integrity of living bone and sinew.
-              </p>
 
               <div className="pt-2">
                 <Link
                   to="/original-works"
                   className="inline-flex items-center space-x-2 text-xs font-mono uppercase tracking-wider text-sky-700 hover:text-sky-900 transition-colors font-semibold"
                 >
-                  <span>Browse All Academic & Archival Works</span>
+                  <span>Browse All Academic &amp; Archival Works</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -422,131 +417,35 @@ export const Home: React.FC = () => {
 
           </div>
 
-        </div>
-      </section>
-
-      {/* SECTION 4: SKETCH / PAINTING / SCULPTURE (Foundational 11 Studies Archive) */}
-      <section id="sketch-painting-sculpture" className="py-20 md:py-32 relative bg-white border-t border-stone-200/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          {/* Section Header */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
-            <div>
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-stone-100 text-stone-700 text-[11px] font-mono tracking-widest uppercase mb-3 font-semibold">
-                <span>FOUNDATIONAL ARCHIVE · 1996 — 2001</span>
-              </div>
-              <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-ink-900 tracking-tight leading-tight">
-                Sketch · Painting · Sculpture
-              </h2>
-              <p className="mt-3 text-base text-ink-600 max-w-2xl font-sans">
-                Explore the tripartite disciplines of Sanjay Rai: academic life drawings on hand-beaten Lokta paper, early expressionist paintings, and classical sculptural studies.
-              </p>
-            </div>
-
-            <Link
-              to="/original-works"
-              className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-ink-900 hover:bg-black text-white text-xs font-semibold tracking-wider uppercase transition-colors shrink-0 shadow-sm"
-            >
-              <span>Explore Original Works</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          {/* Discipline Filter Tabs */}
-          <div className="flex flex-wrap items-center gap-2 mb-10">
-            {[
-              { id: 'ALL' as const, label: 'All Works', count: sketchPaintingSculptureArtworks.length },
-              { id: 'SKETCH' as const, label: 'Sketches & Ink', count: sketchPaintingSculptureArtworks.filter(a => a.category === 'SKETCH & INK' || a.category === 'STUDIES & CHARCOAL').length },
-              { id: 'PAINTING' as const, label: 'Paintings', count: sketchPaintingSculptureArtworks.filter(a => a.category === 'CANVAS & OIL').length },
-              { id: 'SCULPTURE' as const, label: 'Sculptural Studies', count: sketchPaintingSculptureArtworks.filter(a => a.category === 'SCULPTURE').length },
-            ].map((tab) => {
-              const isSelected = selectedDiscipline === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setSelectedDiscipline(tab.id)}
-                  className={`px-4 py-2 rounded-full text-xs font-mono font-medium tracking-wide uppercase transition-all cursor-pointer ${isSelected
-                      ? 'bg-ink-900 text-white shadow-sm'
-                      : 'bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-200/60'
-                    }`}
-                >
-                  <span>{tab.label}</span>
-                  <span className={`ml-1.5 text-[10px] ${isSelected ? 'text-stone-300' : 'text-stone-400'}`}>
-                    ({tab.count})
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-
-          {/* 11 Artworks Responsive Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {filteredStudies.map((artwork) => (
+          {/* Remaining 9 Foundational Studies in Exact Same Card Style */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-4 border-t border-stone-200/60">
+            {additionalStudies.map((artwork) => (
               <div
                 key={artwork.id}
                 onClick={() => handleCardClick(artwork)}
-                className="group cursor-pointer rounded-3xl bg-[#FAF8F5] border border-stone-200/70 p-4 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-sky-300"
+                className="group cursor-pointer rounded-3xl overflow-hidden bg-white p-3 shadow-md hover:shadow-xl transition-all border border-stone-200/60 flex flex-col"
               >
-                {/* Artwork Image Container */}
-                <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-white mb-4 flex items-center justify-center p-3 shadow-2xs">
+                <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#FAF8F5] mb-3">
                   <SmartImage
                     src={artwork.image}
                     fallbackSrc={artwork.fallbackImage}
                     alt={artwork.title}
                     category={artwork.category}
                     objectFit="contain"
-                    className="w-full h-full flex items-center justify-center bg-transparent"
-                    imgClassName="object-contain w-full h-full filter drop-shadow-xs group-hover:scale-102 transition-transform duration-500"
+                    className="w-full h-full p-2 bg-[#F5F2EB]"
                   />
-
-                  {/* Year Tag */}
-                  <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white">
-                    {artwork.year}
-                  </div>
-
-                  {/* Category Pill */}
-                  <div className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-md text-[9px] font-mono tracking-wider uppercase text-ink-900 shadow-2xs">
-                    {artwork.category}
-                  </div>
-
-                  {/* Hover Inspect Pill */}
-                  <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-xs">
-                    <div className="flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-white text-ink-900 text-xs font-semibold shadow-md scale-95 group-hover:scale-100 transition-transform">
-                      <Eye className="w-3.5 h-3.5" />
-                      <span>Zoom Artwork</span>
-                    </div>
+                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white uppercase">
+                    {artwork.category} · {artwork.year}
                   </div>
                 </div>
-
-                {/* Editorial Info */}
-                <div className="space-y-1.5">
-                  <h3 className="font-serif text-base sm:text-lg font-bold text-ink-900 group-hover:text-sky-600 transition-colors leading-snug line-clamp-1">
+                <div className="px-1.5 space-y-1 pb-1">
+                  <h4 className="font-serif text-base font-bold text-ink-900 group-hover:text-sky-600 transition-colors leading-snug">
                     {artwork.title}
-                  </h3>
-                  <p className="text-xs text-stone-500 font-sans line-clamp-1">
-                    {artwork.medium}
+                  </h4>
+                  <p className="text-[11px] text-stone-500 font-sans line-clamp-2 leading-relaxed">
+                    {artwork.description}
                   </p>
-                  <p className="text-[11px] font-mono text-stone-400">
-                    {artwork.dimensions}
-                  </p>
-
-                  <div className="pt-2.5 border-t border-stone-200/60 flex items-center justify-between">
-                    <span className="font-serif text-sm font-bold text-emerald-800">
-                      {artwork.price}
-                    </span>
-                    <a
-                      href={getWhatsAppUrl(`Hello Sanjay Rai, I am inquiring regarding the study "${artwork.title}" (${artwork.year}). Is this piece available for acquisition?`)}
-                      onClick={(e) => e.stopPropagation()}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-1 px-2.5 py-1 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 text-[11px] font-medium border border-emerald-200 transition-all"
-                    >
-                      <WhatsAppIcon className="w-3 h-3 text-emerald-600" />
-                      <span>Inquire</span>
-                    </a>
-                  </div>
                 </div>
-
               </div>
             ))}
           </div>
