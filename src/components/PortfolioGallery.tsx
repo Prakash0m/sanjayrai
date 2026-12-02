@@ -87,16 +87,6 @@ export const PortfolioGallery: React.FC = () => {
                     className="w-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
 
-                  {/* Category Pill on top left */}
-                  <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/85 backdrop-blur-md text-[10px] font-mono tracking-widest text-ink-800 uppercase shadow-sm border border-white/60">
-                    {artwork.category}
-                  </div>
-
-                  {/* Year Tag on top right */}
-                  <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-mono text-white">
-                    {artwork.year}
-                  </div>
-
                   {/* Hover Overlay with View Action */}
                   <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-xs">
                     <div className="flex items-center space-x-2 px-4 py-2 rounded-full bg-white text-ink-900 text-xs font-semibold shadow-lg scale-90 group-hover:scale-100 transition-transform">

@@ -240,9 +240,6 @@ export const SelectedWorks: React.FC = () => {
                         <h3 className="font-serif text-xs sm:text-sm font-bold text-ink-900 truncate">
                           {artwork.title}
                         </h3>
-                        <p className="text-[10px] sm:text-[11px] text-stone-500 font-sans truncate">
-                          {artwork.category} · {artwork.year}
-                        </p>
                       </div>
 
                       <span className="text-[9px] font-mono tracking-wider text-stone-500 bg-stone-100 hover:bg-stone-200 px-2 py-0.5 rounded-full shrink-0 transition-colors">

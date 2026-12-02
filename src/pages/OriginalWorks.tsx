@@ -147,16 +147,6 @@ export const OriginalWorks: React.FC = () => {
                       imgClassName="object-contain w-full h-full filter drop-shadow-xs group-hover:scale-102 transition-transform duration-500"
                     />
 
-                    {/* Year Tag */}
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white">
-                      {artwork.year}
-                    </div>
-
-                    {/* Category Pill */}
-                    <div className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-md text-[9px] font-mono tracking-wider uppercase text-ink-900 shadow-2xs">
-                      {artwork.category}
-                    </div>
-
                     {/* Hover Inspect Pill */}
                     <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-xs">
                       <div className="flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-white text-ink-900 text-xs font-semibold shadow-lg scale-90 group-hover:scale-100 transition-transform">

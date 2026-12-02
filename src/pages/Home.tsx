@@ -342,9 +342,6 @@ export const Home: React.FC = () => {
                     objectFit="contain"
                     className="w-full h-full p-2 bg-[#F5F2EB]"
                   />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white">
-                    ACADEMY ARCHIVE · 1998
-                  </div>
                 </div>
                 <div className="px-1.5 space-y-1">
                   <h4 className="font-serif text-base font-bold text-ink-900 group-hover:text-sky-600 transition-colors">
@@ -368,9 +365,6 @@ export const Home: React.FC = () => {
                     objectFit="contain"
                     className="w-full h-full p-2 bg-[#F5F2EB]"
                   />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white">
-                    STUDIO LIFE STUDY · 1996
-                  </div>
                 </div>
                 <div className="px-1.5 space-y-1">
                   <h4 className="font-serif text-base font-bold text-ink-900 group-hover:text-sky-600 transition-colors">
@@ -434,9 +428,6 @@ export const Home: React.FC = () => {
                     objectFit="contain"
                     className="w-full h-full p-2 bg-[#F5F2EB]"
                   />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-ink-900/80 backdrop-blur-md text-[9px] font-mono text-white uppercase">
-                    {artwork.category} · {artwork.year}
-                  </div>
                 </div>
                 <div className="px-1.5 space-y-1 pb-1">
                   <h4 className="font-serif text-base font-bold text-ink-900 group-hover:text-sky-600 transition-colors leading-snug">

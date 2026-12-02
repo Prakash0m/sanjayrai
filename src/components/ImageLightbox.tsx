@@ -71,11 +71,8 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
       {/* Top Bar Controls */}
       <div className="absolute top-4 inset-x-4 sm:inset-x-8 flex items-center justify-between z-20">
         
-        {/* Counter & Category */}
+        {/* Counter */}
         <div className="flex items-center space-x-3 text-white">
-          <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-xs font-mono tracking-widest uppercase border border-white/10">
-            {currentArtwork.category}
-          </span>
           <span className="text-xs font-mono text-stone-300">
             {currentIndex + 1} / {artworks.length}
           </span>
@@ -162,10 +159,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
         <div className="lg:col-span-4 glass-card-dark p-6 sm:p-7 rounded-3xl border border-white/10 text-white space-y-5 overflow-y-auto max-h-[40vh] lg:max-h-[82vh]">
           
           <div>
-            <span className="text-[11px] font-mono tracking-widest text-sky-400 uppercase">
-              {currentArtwork.category} · {currentArtwork.year}
-            </span>
-            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1 leading-tight">
+            <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight">
               {currentArtwork.title}
             </h3>
           </div>
@@ -179,10 +173,6 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
             <div className="flex justify-between">
               <span className="text-stone-400 font-mono">Dimensions:</span>
               <span className="font-medium text-right text-stone-200">{currentArtwork.dimensions}</span>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-stone-400 font-mono">Archive Code:</span>
-              <span className="font-mono text-right text-sky-300 uppercase">SR-{currentArtwork.id}</span>
             </div>
           </div>
 
