@@ -5,174 +5,174 @@
 
   <!-- 1. Home / Retrospective Archive -->
   <url>
-    <loc>https://sanjayrai.art/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://sanjaybantawa.com.np/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/" />
-    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanjaybantawa.com.np/" />
+    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjaybantawa.com.np/" />
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artist/portrait.jpg</image:loc>
-      <image:title>Sanjay Rai (Bantawa) — Contemporary Sculptor and Painter in Studio</image:title>
-      <image:caption>Portrait of Sanjay Rai Bantawa, celebrated modern Nepali sculptor and painter in his studio in Imadol, Lalitpur, Nepal.</image:caption>
+      <image:loc>https://sanjaybantawa.com.np/images/artist/sanjay-rai-studio.jpg</image:loc>
+      <image:title>Sanjay Rai (Bantawa) — Contemporary Visual Artist in Studio</image:title>
+      <image:caption>Portrait of Sanjay Rai (Bantawa), contemporary Nepali visual artist and painter in Imadol, Lalitpur, Nepal.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artist/avatar.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artist/avatar.jpg</image:loc>
       <image:title>Sanjay Rai (Bantawa) Official Portrait</image:title>
       <image:caption>Sanjay Rai official archival avatar.</image:caption>
     </image:image>
-  </url>
-
-  <!-- 2. Original Works & Paintings Gallery -->
-  <url>
-    <loc>https://sanjayrai.art/original-works</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/original-works" />
-    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/original-works" />
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/kathmandu-valley-festival-dhime.jpg</image:loc>
-      <image:title>Kathmandu Valley Festival and Dhime Rhythms (2021)</image:title>
-      <image:caption>Painting by Sanjay Rai celebrating communal procession, Dhime drummers and Newar women in Haku Patasi.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/kinetic-horses-stupa-bells.jpg</image:loc>
-      <image:title>Celestial Ascent: Kinetic Equus and Valley Spires (2014)</image:title>
-      <image:caption>Original painting by Sanjay Rai featuring turquoise horses ascending towards sacred stupa bells.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/quadriptych-equine-valley-pagodas.jpg</image:loc>
-      <image:title>Valley of the Four Temples Equine Quadriptych (2024)</image:title>
-      <image:caption>Monumental four-panel polyptych painting capturing golden and ivory horses through Kathmandu pagoda shrines.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/traditional-stick-dance-danda-nach.jpg</image:loc>
-      <image:title>Danda Nach: Ritual Stick Dancers (2020)</image:title>
-      <image:caption>Four women performing traditional ritual stick dance in indigenous attire by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/horse-crescent-moon-waters.jpg</image:loc>
-      <image:title>Nocturne: Steed Rising from the Sacred Lake (2020)</image:title>
-      <image:caption>Steed emerging from nocturnal waters with crescent moon and mountain architecture by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/energy-horses-woman-saffron.jpg</image:loc>
-      <image:title>Equine Reverie in Saffron and Vermilion (2019)</image:title>
-      <image:caption>Heavy oil impasto painting of a woman and dynamic stallions in vivid saffron by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/kirat-cymbals-sacred-fish.jpg</image:loc>
-      <image:title>Silam Sakma: Chants of the Kirat Matriarch (2007)</image:title>
-      <image:caption>Kirati matriarch playing ceremonial brass cymbals (jhyamta) and sacred fish river by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/equine-constellation-temples.jpg</image:loc>
-      <image:title>Equine Constellation Above Patan Spires (2022)</image:title>
-      <image:caption>Celestial horses encircling pagoda sanctums in Patan, Nepal by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/galloping-horse-impasto-fire.jpg</image:loc>
-      <image:title>Galloping Stallion in Scarlet Impasto (2018)</image:title>
-      <image:caption>Expressionist canvas of a galloping horse with scarlet mane by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/night-solitude-horses.jpg</image:loc>
-      <image:title>Nocturne with Blue Horse Spirits (2021)</image:title>
-      <image:caption>Contemplative female figure and equine spirits in Prussian blues by Sanjay Rai.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/seated-woman-1999.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/seated-woman-1999.jpg</image:loc>
       <image:title>Study of Seated Woman in Salwar (1999)</image:title>
       <image:caption>Academic life study on archival Lokta paper signed Bantawa 1999.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/anatomical-study-1998.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/anatomical-study-1998.jpg</image:loc>
       <image:title>Anatomical Ecorche and Muscle Architecture (1998)</image:title>
       <image:caption>Rigorous pen and ink study of musculoskeletal kinetics by Sanjay Rai.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/seated-sari-1999.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/seated-sari-1999.jpg</image:loc>
       <image:title>Elder in Traditional Drape (1999)</image:title>
       <image:caption>Introspective pencil portrait of an elder woman in sari on hand-beaten paper by Sanjay Rai.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/himalayan-conversation.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/himalayan-conversation.jpg</image:loc>
       <image:title>The Himalayan Conversation (1997)</image:title>
       <image:caption>Masterpiece depicting mountain pastoral life and village discourse by Sanjay Rai.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/blue-horse-embrace.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/blue-horse-embrace.jpg</image:loc>
       <image:title>Embrace / Spirit of the Blue Horse (2001)</image:title>
       <image:caption>Pastel study celebrating companionship between human and equine spirits by Sanjay Rai.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/yakshi-figure-1999.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/yakshi-figure-1999.jpg</image:loc>
       <image:title>Yakshi with Pot Sculptural Study (1999)</image:title>
       <image:caption>Sculptural study inspired by Licchavi and Kirat terracotta iconography by Sanjay Rai.</image:caption>
     </image:image>
   </url>
 
-  <!-- 3. Art Commissions& Public Monuments -->
+  <!-- 2. Original Works Gallery -->
   <url>
-    <loc>https://sanjayrai.art/commission</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://sanjaybantawa.com.np/original-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanjaybantawa.com.np/original-works" />
+    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjaybantawa.com.np/original-works" />
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/kathmandu-valley-festival-dhime.jpg</image:loc>
+      <image:title>Kathmandu Valley Festival and Dhime Rhythms (2021)</image:title>
+      <image:caption>Painting by Sanjay Rai celebrating communal procession, Dhime drummers and Newar women in Haku Patasi.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/kinetic-horses-stupa-bells.jpg</image:loc>
+      <image:title>Celestial Ascent: Kinetic Equus and Valley Spires (2014)</image:title>
+      <image:caption>Original painting by Sanjay Rai featuring turquoise horses ascending towards sacred stupa bells.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/quadriptych-equine-valley-pagodas.jpg</image:loc>
+      <image:title>Valley of the Four Temples Equine Quadriptych (2024)</image:title>
+      <image:caption>Monumental four-panel polyptych painting capturing golden and ivory horses through Kathmandu pagoda shrines.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/traditional-stick-dance-danda-nach.jpg</image:loc>
+      <image:title>Danda Nach: Ritual Stick Dancers (2020)</image:title>
+      <image:caption>Four women performing traditional ritual stick dance in indigenous attire by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/horse-crescent-moon-waters.jpg</image:loc>
+      <image:title>The Other Self (2020)</image:title>
+      <image:caption>Steed emerging from nocturnal waters with crescent moon and mountain architecture by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/energy-horses-woman-saffron.jpg</image:loc>
+      <image:title>Triangular (2019)</image:title>
+      <image:caption>Oil impasto painting of a woman and dynamic stallions in vivid saffron by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/kirat-cymbals-sacred-fish.jpg</image:loc>
+      <image:title>Sakela Dance (2007)</image:title>
+      <image:caption>Kirati matriarch playing ceremonial brass cymbals (jhyamta) and sacred fish river by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/equine-constellation-temples.jpg</image:loc>
+      <image:title>Fusion of Culture (2022)</image:title>
+      <image:caption>Celestial horses encircling pagoda sanctums in Patan, Nepal by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/galloping-horse-impasto-fire.jpg</image:loc>
+      <image:title>Power of Horse (2018)</image:title>
+      <image:caption>Expressionist canvas of a galloping horse with scarlet mane by Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/night-solitude-horses.jpg</image:loc>
+      <image:title>Nocturne with Blue Horse Spirits (2021)</image:title>
+      <image:caption>Contemplative female figure and equine spirits in Prussian blues by Sanjay Rai.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 3. Art Commissions & Public Monuments -->
+  <url>
+    <loc>https://sanjaybantawa.com.np/commission</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/commission" />
-    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/commission" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanjaybantawa.com.np/commission" />
+    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjaybantawa.com.np/commission" />
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/commissioned-matriarch-portrait.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/commissioned-matriarch-portrait.jpg</image:loc>
       <image:title>Commissioned Portrait of Nepali Matriarch by Sanjay Rai</image:title>
       <image:caption>Private oil portrait commission in saffron sari and turquoise ground by Sanjay Rai (Bantawa).</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/commissioned-gentleman-portrait-2006.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/commissioned-gentleman-portrait-2006.jpg</image:loc>
       <image:title>Commissioned Portrait in Warm Umber (2006) by Sanjay Rai</image:title>
       <image:caption>Private oil portrait commission signed Sanjay-006 by Nepali contemporary artist Sanjay Rai.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artworks/goddess-staff-1998.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artworks/goddess-staff-1998.jpg</image:loc>
       <image:title>The Kirati Ancestral Guardian Public Monument</image:title>
       <image:caption>12-foot public sculpture in chiseled black granite at Dharan Civic Heritage Square by Sanjay Rai.</image:caption>
     </image:image>
   </url>
 
-  <!-- 4. Media, Documentary & Publications -->
+  <!-- 4. Media, Documentary & Press Archives -->
   <url>
-    <loc>https://sanjayrai.art/media</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://sanjaybantawa.com.np/media</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/media" />
-    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanjaybantawa.com.np/media" />
+    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjaybantawa.com.np/media" />
     <image:image>
-      <image:loc>https://sanjayrai.art/images/artist/walking-with-art-thumb.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/artist/walking-with-art-thumb.jpg</image:loc>
       <image:title>Walking with Art Documentary Thumbnail</image:title>
       <image:caption>Documentary on Sanjay Rai, directed by SandipR for Moment Invitational 2020.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/press/kantipur-2012-article.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/press/kantipur-2012-article.jpg</image:loc>
       <image:title>Kantipur National Daily Feature on Sanjay Bantawa (2012)</image:title>
       <image:caption>Newspaper feature 'Wheelchair, Horse and Woman' covering Sanjay Bantawa's 2012 solo exhibition at Arupan Art Gallery.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/press/vibes-of-struggle-2014-catalogue.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/press/vibes-of-struggle-2014-catalogue.jpg</image:loc>
       <image:title>Vibes of Struggle 3rd Solo Painting Exhibition Catalogue (2014)</image:title>
       <image:caption>Official exhibition catalogue for Vibes of Struggle by Sanjay Bantawa at Nepal Academy of Fine Arts.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/press/vibes-of-struggle-press-2014.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/press/vibes-of-struggle-press-2014.jpg</image:loc>
       <image:title>Vibes of Struggle Press Review (March 2014)</image:title>
       <image:caption>Newspaper article covering Sanjay Bantawa's Vibes of Struggle solo painting exhibition in Kathmandu.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/press/sanjaya-bantawa-vision-2000-article.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/press/sanjaya-bantawa-vision-2000-article.jpg</image:loc>
       <image:title>Sanjaya Bantawa - An Iota of Inspiration (December 2000)</image:title>
       <image:caption>Archival press feature by Sudeep Ojha covering Sanjay Bantawa's debut Vision 2000 exhibition.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sanjayrai.art/images/press/vision-2000-bamboo-gallery.jpg</image:loc>
+      <image:loc>https://sanjaybantawa.com.np/images/press/vision-2000-bamboo-gallery.jpg</image:loc>
       <image:title>VISION 2000 Solo Painting Exhibition Brochure (2000)</image:title>
       <image:caption>Original poster and brochure for Vision 2000 by Sanjay Bantawa at Bamboo Gallery, Kathmandu.</image:caption>
     </image:image>
@@ -180,12 +180,12 @@
 
   <!-- 5. Contact & Studio Archive Representation -->
   <url>
-    <loc>https://sanjayrai.art/contact</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://sanjaybantawa.com.np/contact</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/contact" />
-    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanjaybantawa.com.np/contact" />
+    <xhtml:link rel="alternate" hreflang="ne" href="https://sanjaybantawa.com.np/contact" />
   </url>
 
 </urlset>

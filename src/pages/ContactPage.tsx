@@ -39,7 +39,7 @@ export const ContactPage: React.FC = () => {
 
     // Compose official email to sanjaybantawa222@gmail.com
     const subject = `Art & Studio Inquiry from ${formData.name}`;
-    const body = `Dear Sanjay Rai,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}\n\n---\nSent via Sanjay Rai Official Portfolio (sanjayrai.art)`;
+    const body = `Dear Sanjay Rai,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}\n\n---\nSent via Sanjay Rai Official Portfolio (sanjaybantawa.com.np)`;
 
     // 1. Direct Web Gmail Composer URL
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

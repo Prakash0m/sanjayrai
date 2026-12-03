@@ -16,14 +16,14 @@ export const SEO: React.FC<SEOProps> = ({
   description,
   keywords,
   canonicalPath,
-  ogImage = '/images/artist/portrait.jpg',
+  ogImage = '/images/artist/sanjay-rai-studio.jpg',
   ogType = 'website',
   jsonLd,
 }) => {
   const location = useLocation();
   const currentPath = canonicalPath || location.pathname;
-  const canonicalUrl = `https://sanjayrai.art${currentPath === '/' ? '' : currentPath}`;
-  const fullImageUrl = ogImage.startsWith('http') ? ogImage : `https://sanjayrai.art${ogImage}`;
+  const canonicalUrl = `https://sanjaybantawa.com.np${currentPath === '/' ? '' : currentPath}`;
+  const fullImageUrl = ogImage.startsWith('http') ? ogImage : `https://sanjaybantawa.com.np${ogImage}`;
 
   const defaultKeywords = 
     "Sanjay Rai, Sanjay Rai Bantawa, Sanjay Bantawa, Nepali Artist, Nepali Sculptor, Contemporary Nepali Painting, Lalitpur Artist Studio, Imadol Art Studio, Nepal Art Council, Kathmandu Fine Art, Kirat Mundhum Art, Modern Himalayan Art, Terracotta Sculpture Nepal, Lokta Paper Drawing, Asian Contemporary Sculpture, South Asian Modern Art, Himalayan Stone Sculpture, Fine Arts Nepal, Nepal Heritage Art, Public Monuments Kathmandu, #SanjayRai, #SanjayRaiBantawa, #NepaliArt, #ContemporarySculpture, #HimalayanArt, #NepalFineArt, #KiratArt, #ImadolLalitpur, #AsianModernism";

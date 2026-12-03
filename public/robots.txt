@@ -25,5 +25,5 @@ User-agent: Yandex
 Allow: /
 
 # Canonical Sitemap and Host
-Sitemap: https://sanjayrai.art/sitemap.xml
-Host: https://sanjayrai.art
+Sitemap: https://sanjaybantawa.com.np/sitemap.xml
+Host: https://sanjaybantawa.com.np
