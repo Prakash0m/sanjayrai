@@ -29,7 +29,7 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   artistName: "Sanjay Rai (Bantawa)",
-  artistSubtitle: "Sculptor, Painter & Contemporary Thinker",
+  artistSubtitle: "Contemporary Visual Artist",
   artistHeritage: "Bantawa Rai · Eastern Nepal & Kathmandu Valley",
   whatsAppNumber: "9779849826124", // Official WhatsApp number: 9849826124 (Nepal +977)
   phoneFormatted: "+977 9849826124",

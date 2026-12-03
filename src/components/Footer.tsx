@@ -37,7 +37,7 @@ export const Footer: React.FC = () => {
             </div>
 
             <p className="text-xs text-stone-400 font-sans leading-relaxed max-w-sm">
-              Archival inventory, life studies on Lokta paper, and monumental stone sculptures representing four decades of Nepalese modernist research.
+              Art is a creative expression that emerges from the exploration and deep contemplation of emotions, thoughts, intellect, and philosophical concepts, and is transformed into meaningful artistic forms.
             </p>
 
             <div className="flex items-center space-x-3 pt-2">

@@ -3,13 +3,13 @@ import { pastCommissions, Artwork } from '../data/portfolio';
 import { SmartImage } from '../components/SmartImage';
 import { ImageLightbox } from '../components/ImageLightbox';
 import { getWhatsAppUrl } from '../config/site';
-import { 
-  ChevronLeft, 
-  ChevronRight, 
-  Check, 
-  Send, 
-  AlertCircle, 
-  Eye, 
+import {
+  ChevronLeft,
+  ChevronRight,
+  Check,
+  Send,
+  AlertCircle,
+  Eye,
   Play,
   Pause
 } from 'lucide-react';
@@ -176,7 +176,7 @@ export const CommissionWork: React.FC = () => {
         canonicalPath="/commission"
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
-        
+
         {/* PAGE HEADER */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-ink-900 leading-tight">
@@ -184,13 +184,13 @@ export const CommissionWork: React.FC = () => {
           </h1>
 
           <p className="text-sm sm:text-base text-ink-600 max-w-2xl mx-auto font-sans leading-relaxed">
-            Monumental public sculptures, civic installations, architectural terracotta reliefs, and bespoke private salon commissions tailored to space and heritage.
+            You can commission all types of paintings, book cover designs, portraits, and illustrations, customized according to your needs and requirements.
           </p>
         </div>
 
         {/* 3D RUNNING / SPINNING CAROUSEL TRACK (BOX VITRA ONLY IMAGE) */}
         <div className="relative select-none">
-          
+
           {/* Controls Bar: Play/Pause, Arrow Buttons */}
           <div className="flex items-center justify-end mb-4 px-2">
             <div className="flex items-center space-x-2">
@@ -256,19 +256,18 @@ export const CommissionWork: React.FC = () => {
               const rotateY = offset > 0 ? -12 : offset < 0 ? 12 : 0;
               const scale = isCenter ? 1.04 : Math.max(0.74, 0.9 - absOffset * 0.08);
               const zIndex = 30 - Math.round(absOffset * 5);
-              const opacity = isCenter 
-                ? 1 
-                : !isVisible 
-                  ? 0 
+              const opacity = isCenter
+                ? 1
+                : !isVisible
+                  ? 0
                   : Math.max(0, 0.88 - absOffset * 0.22);
 
               return (
                 <div
                   key={commission.id}
                   onClick={() => handleCardClick(idx)}
-                  className={`group absolute w-[230px] h-[300px] sm:w-[270px] sm:h-[355px] md:w-[310px] md:h-[400px] rounded-3xl overflow-hidden cursor-pointer select-none ${
-                    isDragging ? 'transition-none' : 'transition-all duration-800 ease-[cubic-bezier(0.25,1,0.5,1)]'
-                  }`}
+                  className={`group absolute w-[230px] h-[300px] sm:w-[270px] sm:h-[355px] md:w-[310px] md:h-[400px] rounded-3xl overflow-hidden cursor-pointer select-none ${isDragging ? 'transition-none' : 'transition-all duration-800 ease-[cubic-bezier(0.25,1,0.5,1)]'
+                    }`}
                   style={{
                     transform: `translateX(${translateX}px) rotateY(${rotateY}deg) scale(${scale})`,
                     zIndex,
@@ -280,11 +279,10 @@ export const CommissionWork: React.FC = () => {
                 >
                   {/* BOX VITRA ONLY IMAGE (PURE ARTWORK PRESENTATION) */}
                   <div
-                    className={`w-full h-full rounded-3xl overflow-hidden bg-white border p-3 flex items-center justify-center transition-all duration-800 ${
-                      isCenter
-                        ? 'border-stone-300 shadow-xl ring-2 ring-stone-900/10'
-                        : 'border-stone-200/70 shadow-md'
-                    }`}
+                    className={`w-full h-full rounded-3xl overflow-hidden bg-white border p-3 flex items-center justify-center transition-all duration-800 ${isCenter
+                      ? 'border-stone-300 shadow-xl ring-2 ring-stone-900/10'
+                      : 'border-stone-200/70 shadow-md'
+                      }`}
                   >
                     <div className="relative w-full h-full rounded-2xl overflow-hidden bg-[#FAF8F5] flex items-center justify-center p-2.5">
                       <SmartImage
@@ -324,11 +322,10 @@ export const CommissionWork: React.FC = () => {
                 key={idx}
                 onClick={() => setCurrentIndex(idx)}
                 aria-label={`Jump to commission ${idx + 1}`}
-                className={`transition-all duration-500 rounded-full ${
-                  idx === currentIndex
-                    ? 'w-6 h-1.5 bg-ink-900'
-                    : 'w-1.5 h-1.5 bg-stone-300 hover:bg-stone-400'
-                }`}
+                className={`transition-all duration-500 rounded-full ${idx === currentIndex
+                  ? 'w-6 h-1.5 bg-ink-900'
+                  : 'w-1.5 h-1.5 bg-stone-300 hover:bg-stone-400'
+                  }`}
               />
             ))}
           </div>
@@ -337,7 +334,7 @@ export const CommissionWork: React.FC = () => {
 
         {/* COMMISSION ENQUIRY FORM */}
         <div className="max-w-2xl mx-auto rounded-3xl bg-white/90 backdrop-blur-md p-6 sm:p-10 border border-stone-200/70 shadow-sm space-y-6">
-          
+
           <div className="text-center space-y-2">
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-ink-900">
               Commission Enquiry Form
@@ -348,7 +345,7 @@ export const CommissionWork: React.FC = () => {
           </div>
 
           <form onSubmit={handleSubmit} noValidate className="space-y-4 pt-2">
-            
+
             {/* Name Field */}
             <div>
               <label htmlFor="comm-name" className="block text-xs font-mono font-semibold uppercase text-stone-700 mb-1.5">
@@ -363,9 +360,8 @@ export const CommissionWork: React.FC = () => {
                   if (errors.name) setErrors({ ...errors, name: '' });
                 }}
                 placeholder="e.g. Maya Shrestha / Heritage Institution"
-                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${
-                  errors.name ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                }`}
+                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${errors.name ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                  }`}
               />
               {errors.name && (
                 <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">
@@ -389,9 +385,8 @@ export const CommissionWork: React.FC = () => {
                   if (errors.phone) setErrors({ ...errors, phone: '' });
                 }}
                 placeholder="e.g. +977 9841 000000 / +1 (555) 000-0000"
-                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${
-                  errors.phone ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                }`}
+                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${errors.phone ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                  }`}
               />
               {errors.phone && (
                 <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">
@@ -415,9 +410,8 @@ export const CommissionWork: React.FC = () => {
                   if (errors.message) setErrors({ ...errors, message: '' });
                 }}
                 placeholder="Describe your intended space (civic square, garden, atrium, residence), desired medium (granite, bronze, terracotta, canvas), dimensions, and anticipated timeline..."
-                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all resize-none ${
-                  errors.message ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                }`}
+                className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all resize-none ${errors.message ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                  }`}
               />
               {errors.message && (
                 <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">

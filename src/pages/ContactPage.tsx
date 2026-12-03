@@ -43,7 +43,7 @@ export const ContactPage: React.FC = () => {
 
     // 1. Direct Web Gmail Composer URL
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    
+
     // 2. Fallback mailto URL for native Mail/Gmail apps
     const mailtoUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
@@ -63,7 +63,7 @@ export const ContactPage: React.FC = () => {
         canonicalPath="/contact"
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-16">
-        
+
         {/* Page Heading: Exact Requirement: "Get in Touch" */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-ink-900 leading-tight">
@@ -71,18 +71,18 @@ export const ContactPage: React.FC = () => {
           </h1>
 
           <p className="text-sm sm:text-base text-ink-600 max-w-xl mx-auto font-sans leading-relaxed">
-            Connect directly with Sanjay Rai’s studio archive in Imadol, Lalitpur for acquisitions, museum curation, lectures, or private commissions.
+            Connect directly with Sanjay Rai’s studio archive in Imadol, Lalitpur.
           </p>
         </div>
 
         {/* 2-Column Grid: Left: Contact Details Block / Right: Contact Form */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 max-w-6xl mx-auto items-start">
-          
+
           {/* LEFT: CONTACT DETAILS BLOCK (Address/Location, Phone, Email) */}
           <div className="lg:col-span-5 space-y-6">
-            
+
             <div className="rounded-3xl bg-white p-6 sm:p-8 border border-stone-200/70 shadow-sm space-y-6">
-              
+
               <div className="space-y-1">
                 <span className="text-[10px] font-mono tracking-widest uppercase text-stone-400 font-semibold">
                   STUDIO ARCHIVE DESK
@@ -235,7 +235,7 @@ export const ContactPage: React.FC = () => {
           {/* RIGHT: CONTACT FORM (Name, Email, Message, Submit Button) */}
           <div className="lg:col-span-7">
             <div className="rounded-3xl bg-white p-6 sm:p-10 border border-stone-200/70 shadow-lg space-y-6">
-              
+
               <div className="space-y-1">
                 <span className="text-[10px] font-mono tracking-widest uppercase text-stone-400 font-semibold">
                   SEND A DIRECT MESSAGE
@@ -256,7 +256,7 @@ export const ContactPage: React.FC = () => {
               </div>
 
               <form onSubmit={handleSubmit} noValidate className="space-y-4 pt-1">
-                
+
                 {/* Name */}
                 <div>
                   <label htmlFor="contact-name" className="block text-xs font-mono font-semibold uppercase text-stone-700 mb-1.5">
@@ -271,9 +271,8 @@ export const ContactPage: React.FC = () => {
                       if (errors.name) setErrors({ ...errors, name: '' });
                     }}
                     placeholder="e.g. Ramesh Karki / Collector / Curator"
-                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${
-                      errors.name ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                    }`}
+                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${errors.name ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                      }`}
                   />
                   {errors.name && (
                     <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">
@@ -297,9 +296,8 @@ export const ContactPage: React.FC = () => {
                       if (errors.email) setErrors({ ...errors, email: '' });
                     }}
                     placeholder="e.g. yourname@example.com"
-                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${
-                      errors.email ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                    }`}
+                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all ${errors.email ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                      }`}
                   />
                   {errors.email && (
                     <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">
@@ -323,9 +321,8 @@ export const ContactPage: React.FC = () => {
                       if (errors.message) setErrors({ ...errors, message: '' });
                     }}
                     placeholder="Share your inquiry, acquisition interest, or exhibition proposal..."
-                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all resize-none ${
-                      errors.message ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
-                    }`}
+                    className={`w-full px-4 py-3 rounded-2xl bg-[#FAF8F5] border text-ink-900 text-sm focus:outline-none transition-all resize-none ${errors.message ? 'border-rose-400 ring-1 ring-rose-400' : 'border-stone-200 focus:border-ink-900'
+                      }`}
                   />
                   {errors.message && (
                     <div className="flex items-center space-x-1 text-rose-600 text-xs mt-1">

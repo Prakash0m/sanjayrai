@@ -34,7 +34,7 @@ export const Media: React.FC = () => {
         canonicalPath="/media"
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-28">
-        
+
         {/* Page Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-ink-900 leading-tight">
@@ -65,7 +65,7 @@ export const Media: React.FC = () => {
           {/* Grand Featured Cinema Card */}
           {featuredVideo && (
             <div className="w-full">
-              
+
               {/* Cinema Screen Container (Widescreen Cinema Ratio) */}
               <div className="relative w-full aspect-video sm:aspect-[21/9] max-h-[520px] rounded-2xl sm:rounded-[28px] overflow-hidden bg-black shadow-2xl ring-1 ring-black/10">
                 {activeVideo === featuredVideo.id ? (
@@ -86,7 +86,7 @@ export const Media: React.FC = () => {
                     </button>
                   </div>
                 ) : (
-                  <div 
+                  <div
                     onClick={() => setActiveVideo(featuredVideo.id)}
                     className="relative w-full h-full cursor-pointer group/screen overflow-hidden"
                   >
@@ -282,14 +282,14 @@ export const Media: React.FC = () => {
                 3. Retrospective Catalogue & Monograph (PDF)
               </h2>
               <p className="text-xs text-stone-500 font-sans">
-                Official 120-page comprehensive retrospective exhibition book available for curators and collectors.
+
               </p>
             </div>
           </div>
 
           <div className="rounded-3xl bg-white border border-stone-200/90 shadow-md p-6 sm:p-8 lg:p-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-              
+
               {/* Left — Elegant standalone book frame with zoomed portrait */}
               <div className="lg:col-span-4 flex justify-center items-center">
                 <div className="relative w-44 sm:w-52 aspect-[9/13.5] rounded-2xl overflow-hidden shadow-2xl border border-stone-200 bg-stone-100 group transition-transform duration-300 hover:scale-[1.02]">

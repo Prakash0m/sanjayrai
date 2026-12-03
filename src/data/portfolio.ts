@@ -564,7 +564,7 @@ export const mediaPublications: MediaPublication[] = [
 ];
 
 export const monographCatalogue = {
-  title: "Sanjay Rai (Bantawa): Paper, Grace & Clay",
+  title: "Sanjay Rai (Bantawa)",
   subtitle: "Three Decades of Sculpture, Life Studies, and Philosophical Form (1994 – 2024)",
   pages: "128 Pages · Full Color Quad-Tone Printing",
   publisher: "Nepal Art Council & Siddhartha Arts Foundation",
