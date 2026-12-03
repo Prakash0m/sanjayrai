@@ -28,7 +28,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
   }, [location.pathname]);
 
   // Exact 5 main navigation items in the required order:
-  // Home | Original Works | Commission Work | Media | Contact
+  // Home | Original Works | Art Commissions| Media | Contact
   const navLinks = [
     { label: 'Home', path: '/' },
     { label: 'Original Works', path: '/original-works' },
@@ -40,15 +40,14 @@ export const Navbar: React.FC<NavbarProps> = () => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
-          isScrolled
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${isScrolled
             ? 'glass-nav py-3 border-b border-stone-200/50 shadow-sm'
             : 'bg-transparent py-4 sm:py-5'
-        }`}
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
-            
+
             {/* Artist Brand with Portrait Avatar */}
             <Link
               to="/"
@@ -80,10 +79,9 @@ export const Navbar: React.FC<NavbarProps> = () => {
                     to={link.path}
                     end={link.path === '/'}
                     className={({ isActive }) =>
-                      `px-3.5 py-1.5 rounded-full text-xs font-medium tracking-wide transition-all ${
-                        isActive
-                          ? 'bg-ink-900 text-white shadow-sm font-semibold'
-                          : 'text-ink-600 hover:text-ink-900 hover:bg-stone-100/70'
+                      `px-3.5 py-1.5 rounded-full text-xs font-medium tracking-wide transition-all ${isActive
+                        ? 'bg-ink-900 text-white shadow-sm font-semibold'
+                        : 'text-ink-600 hover:text-ink-900 hover:bg-stone-100/70'
                       }`
                     }
                   >
@@ -135,7 +133,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
               <span className="text-[11px] font-mono tracking-widest text-ink-400 uppercase px-3 mb-1">
                 Portfolio Navigation
               </span>
-              
+
               {navLinks.map((link) => (
                 <NavLink
                   key={link.path}
@@ -143,10 +141,9 @@ export const Navbar: React.FC<NavbarProps> = () => {
                   end={link.path === '/'}
                   onClick={() => setMobileMenuOpen(false)}
                   className={({ isActive }) =>
-                    `px-4 py-3 rounded-2xl text-sm font-medium transition-colors flex items-center justify-between ${
-                      isActive
-                        ? 'bg-ink-900 text-white font-semibold'
-                        : 'text-ink-800 hover:bg-stone-100/90 active:bg-stone-200'
+                    `px-4 py-3 rounded-2xl text-sm font-medium transition-colors flex items-center justify-between ${isActive
+                      ? 'bg-ink-900 text-white font-semibold'
+                      : 'text-ink-800 hover:bg-stone-100/90 active:bg-stone-200'
                     }`
                   }
                 >

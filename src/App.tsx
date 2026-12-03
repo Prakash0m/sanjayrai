@@ -6,7 +6,7 @@ import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
 
 // 5 Dedicated Page Views matching exact site map:
-// Home | Original Works | Commission Work | Media | Contact
+// Home | Original Works | Art Commissions| Media | Contact
 import { Home } from './pages/Home';
 import { OriginalWorks } from './pages/OriginalWorks';
 import { CommissionWork } from './pages/CommissionWork';
@@ -17,7 +17,7 @@ export const App: React.FC = () => {
   return (
     <BrowserRouter>
       <div className="relative min-h-screen bg-[#FAF8F5] text-ink-900 selection:bg-sky-500/20 selection:text-sky-900 font-sans flex flex-col justify-between">
-        
+
         {/* Scroll restoration helper */}
         <ScrollToTop />
 
