@@ -3,7 +3,7 @@ import { mediaVideos, mediaPublications, monographCatalogue, Artwork } from '../
 import { SmartImage } from '../components/SmartImage';
 import { ImageLightbox } from '../components/ImageLightbox';
 import { getWhatsAppUrl } from '../config/site';
-import { WhatsAppIcon } from '../components/Icons';
+import { WhatsAppIcon, WhatsAppColorIcon, YouTubeColorIcon } from '../components/Icons';
 import { Video, BookOpen, FileText, Download, ExternalLink, Play, Eye, X } from 'lucide-react';
 import { SEO } from '../components/SEO';
 
@@ -164,9 +164,9 @@ export const Media: React.FC = () => {
                         href={featuredVideo.youtubeUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center space-x-1.5 px-4 py-3 rounded-full bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
+                        className="inline-flex items-center justify-center space-x-2 px-4 py-3 rounded-full bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
                       >
-                        <Play className="w-3.5 h-3.5 fill-current text-red-600" />
+                        <YouTubeColorIcon className="w-5 h-5 shrink-0" />
                         <span>YouTube</span>
                         <ExternalLink className="w-3 h-3 ml-0.5 opacity-60" />
                       </a>
@@ -176,9 +176,9 @@ export const Media: React.FC = () => {
                       href={getWhatsAppUrl("Hello Sanjay Rai, I watched your documentary 'Walking with Art' and would like to learn more.")}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center space-x-1.5 px-4 py-3 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
+                      className="inline-flex items-center justify-center space-x-2 px-4 py-3 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
                     >
-                      <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-600" />
+                      <WhatsAppColorIcon className="w-[18px] h-[18px] shrink-0" />
                       <span>WhatsApp</span>
                     </a>
                   </div>
