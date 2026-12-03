@@ -269,20 +269,6 @@ export const portfolioArtworks: Artwork[] = [
     description: "Vertical ascension of mythical turquoise horses traversing ceremonial temple spires, stupa bells, and constellations of stippled pigment. Signed 'Sanjay 2014'."
   },
   {
-    id: "art-14",
-    title: "Kirat Ancestral Shaman & Sacred Chindo",
-    category: "CANVAS & OIL",
-    medium: "Oil, gouache and gold leaf on canvas",
-    dimensions: "30 × 42 in (76 × 107 cm)",
-    year: "2020",
-    price: "NPR 420,000 / $3,150",
-    image: "/images/artworks/kirat-shaman-peacock-headdress.jpg",
-    isFeatured: true,
-    aspectRatio: "wide",
-    description: "Introspective portrait of a Kirati shaman elder adorned with a peacock-feather crown and beaded band. Flowing across his torso are sacred chindo gourds, dhyangro drums, and rivers of mythical fish. Signed 'Sanjay 2020'.",
-    curatorNotes: "Core masterpiece from Sanjay Rai's Mundhum cosmology suite."
-  },
-  {
     id: "art-15",
     title: "Valley of the Four Temples: Equine Quadriptych",
     category: "CANVAS & OIL",
@@ -468,17 +454,6 @@ export const pastCommissions: CommissionItem[] = [
     client: "Patan Heritage Conservation Trust",
     image: "/images/artworks/kathmandu-valley-festival-dhime.jpg",
     description: "Celebrating centuries of Newar and Kirat cultural unity, rhythmic drumming, and floral offerings in historic Patan."
-  },
-  {
-    id: "comm-7",
-    title: "The Shaman's Mundhum Invocation",
-    type: "Indigenous Heritage Commission",
-    medium: "Oil, gouache and gold leaf on canvas",
-    year: "2020",
-    location: "Kirat Cultural Archive & Museum, Dharan",
-    client: "Kirat Indigenous Knowledge Trust",
-    image: "/images/artworks/kirat-shaman-peacock-headdress.jpg",
-    description: "Honoring ancestral oral traditions with ceremonial chindo vessels, peacock plumage, and sacred river fish symbolism."
   },
   {
     id: "comm-8",
