@@ -122,6 +122,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sanjayrai.art/commission" />
     <xhtml:link rel="alternate" hreflang="ne" href="https://sanjayrai.art/commission" />
     <image:image>
+      <image:loc>https://sanjayrai.art/images/artworks/commissioned-matriarch-portrait.jpg</image:loc>
+      <image:title>Commissioned Portrait of Nepali Matriarch by Sanjay Rai</image:title>
+      <image:caption>Private oil portrait commission in saffron sari and turquoise ground by Sanjay Rai (Bantawa).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sanjayrai.art/images/artworks/commissioned-gentleman-portrait-2006.jpg</image:loc>
+      <image:title>Commissioned Portrait in Warm Umber (2006) by Sanjay Rai</image:title>
+      <image:caption>Private oil portrait commission signed Sanjay-006 by Nepali contemporary artist Sanjay Rai.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://sanjayrai.art/images/artworks/goddess-staff-1998.jpg</image:loc>
       <image:title>The Kirati Ancestral Guardian Public Monument</image:title>
       <image:caption>12-foot public sculpture in chiseled black granite at Dharan Civic Heritage Square by Sanjay Rai.</image:caption>
