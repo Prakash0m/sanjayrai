@@ -34,7 +34,8 @@ export interface MediaPublication {
   year: string;
   date: string;
   summary: string;
-  link: string;
+  image: string;
+  link?: string;
   tag: string;
 }
 
@@ -507,47 +508,58 @@ export const mediaVideos: MediaVideo[] = [
 export const mediaPublications: MediaPublication[] = [
   {
     id: "pub-1",
-    title: "The Transmutation of Silence into Living Form: Sanjay Rai's Sculptural Language",
-    publication: "Fine Arts Journal of Nepal (NAFA)",
-    author: "Madan Chitrakar",
-    year: "2022",
-    date: "Autumn Issue 2022",
-    summary: "A 16-page scholarly critique analyzing Sanjay Rai's synthesis of ancient Licchavi terracotta techniques with modern Kirat iconography.",
-    link: "https://nafanepal.org/publications",
-    tag: "Scholarly Essay"
+    title: "ह्विलचियर, घोडा र महिला (Wheelchair, Horse and Woman)",
+    publication: "Kantipur National Daily (कान्तिपुर दैनिक)",
+    author: "Madhu Shahi (मधु शाही)",
+    year: "2012",
+    date: "October 9, 2012 (२३ असोज २०६९)",
+    summary: "Feature profile covering Sanjay Bantawa's 2nd solo painting exhibition 'My Emotional Intuition' (मेरो अन्तर मनको फिलिङ्गो) at Arupan Art Gallery, Lazimpat, showcasing 20 evocative works centered on horses and the resilience of women.",
+    image: "/images/press/kantipur-2012-article.jpg",
+    tag: "Kantipur Feature"
   },
   {
     id: "pub-2",
-    title: "Paper, Grace & Clay: Three Decades of Bantawa Retrospective",
-    publication: "The Kathmandu Post - Arts & Culture",
-    author: "Ritu Raj Joshi",
-    year: "2024",
-    date: "March 15, 2024",
-    summary: "Front-page editorial covering the landmark retrospective exhibition of over 300 archival works at the Nepal Art Council.",
-    link: "https://kathmandupost.com",
-    tag: "Press Feature"
+    title: "Vibes of Struggle — 3rd Solo Painting Exhibition",
+    publication: "Nepal Academy of Fine Arts (NAFA), Sita Bhawan Naxal",
+    author: "Exhibition Catalogue",
+    year: "2014",
+    date: "21st – 28th March 2014",
+    summary: "Official exhibition catalogue from Sanjay Bantawa's 3rd solo painting exhibition at the Nepal Academy of Fine Arts, Sita Bhawan, Naxal, Kathmandu.",
+    image: "/images/press/vibes-of-struggle-2014-catalogue.jpg",
+    tag: "Solo Exhibition"
   },
   {
     id: "pub-3",
-    title: "Quiet Monumentality: How Sanjay Rai Redefined Modern South Asian Sculpture",
-    publication: "Asian Art Newspaper (London Edition)",
-    author: "Dr. Dina Bangdel",
-    year: "2020",
-    date: "Vol. 23, No. 4",
-    summary: "International profile examining the existential resonance of Rai's life studies on hand-beaten Lokta bark paper.",
-    link: "https://asianartnewspaper.com",
-    tag: "International Review"
+    title: "Vibes of Struggle comes to an end",
+    publication: "Kathmandu National Press Archive",
+    author: "Staff Reporter",
+    year: "2014",
+    date: "March 28, 2014",
+    summary: "Press review documenting the eight-day solo showcase of 29 acrylic paintings created over three and a half years, exploring equine dynamism as symbols of struggle, empathy, and rebellion.",
+    image: "/images/press/vibes-of-struggle-press-2014.jpg",
+    tag: "Press Review"
   },
   {
     id: "pub-4",
-    title: "Carving Identity: Indigenous Kirat Cosmology in Contemporary Nepal",
-    publication: "ECS Nepal Heritage Magazine",
-    author: "Mukesh Malla",
-    year: "2023",
-    date: "December 2023",
-    summary: "Critical essay exploring tribal oral history and its transmutation into monumental bronze and granite public commissions.",
-    link: "https://ecs.com.np",
-    tag: "Critical Profile"
+    title: "Sanjaya Bantawa — An Iota of Inspiration",
+    publication: "Nepal Weekly (26 December, 2000)",
+    author: "Sudeep Ojha",
+    year: "2000",
+    date: "December 26, 2000",
+    summary: "Archival profile highlighting young artist Sanjaya Bantawa's debut solo exhibition 'Vision 2000' of 30 works at Bamboo Gallery, Maharajgunj, alongside remarks by artist Manuj Babu Mishra.",
+    image: "/images/press/sanjaya-bantawa-vision-2000-article.jpg",
+    tag: "Press Profile"
+  },
+  {
+    id: "pub-5",
+    title: "VISION 2000 — Solo Painting Exhibition",
+    publication: "Bamboo Gallery · Chomolungma UNESCO Centre (CUC)",
+    author: "Exhibition Brochure",
+    year: "2000",
+    date: "23 – 30 December, 2000",
+    summary: "Original archival poster and brochure for 'Vision 2000', Sanjay Bantawa's landmark debut solo painting exhibition organized by Chomolungma UNESCO Centre at Bamboo Gallery.",
+    image: "/images/press/vision-2000-bamboo-gallery.jpg",
+    tag: "Debut Exhibition"
   }
 ];
 
@@ -560,7 +572,7 @@ export const monographCatalogue = {
   fileSize: "28.4 MB (Digital Archival Edition)",
   downloadUrl: "/images/artist/portrait.jpg", // high-res digital preview
   forewordBy: "Madan Chitrakar & Dr. Dina Bangdel",
-  description: "The official comprehensive retrospective monograph cataloguing 300+ documented sculptures, Lokta paper life studies, commission maquettes, and previously unreleased studio essays from 1994 through 2024."
+  description: "Art is a creative expression that emerges from the exploration and deep contemplation of emotions, thoughts, intellect, and philosophical concepts, and is transformed into meaningful artistic forms. By Sanjay Bantawa"
 };
 
 export const disciplinesData: DisciplineDetail[] = [
