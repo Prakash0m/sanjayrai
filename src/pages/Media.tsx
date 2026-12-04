@@ -28,7 +28,7 @@ export const Media: React.FC = () => {
   return (
     <div className="pt-24 pb-16 sm:pt-36 sm:pb-32 bg-[#FAF8F5] min-h-screen">
       <SEO
-        title="Media, Press & Monograph — Sanjay Rai (Bantawa) | Walking with Art Documentary"
+        title="Sanjay Bantawa"
         description="Archival media, documentaries, press essays, and official 120-page monograph cataloguing thirty years of Sanjay Rai's studio practice and retrospective exhibitions."
         keywords="Walking with Art Documentary, Sanjay Rai Monograph, Fine Arts Journal Nepal, Nepal Art Council Retrospective, Lalitpur Art Archive, #SanjayRaiMedia, #WalkingWithArt"
         canonicalPath="/media"

@@ -36,7 +36,7 @@ export const Home: React.FC = () => {
   return (
     <div className="space-y-0">
       <SEO
-        title="Sanjay Rai (Bantawa) — Sculptor, Painter & Contemporary Nepali Artist"
+        title="Sanjay Bantawa"
         description="Official portfolio and retrospective archive of Sanjay Rai (Bantawa). Three decades of monumental sculpture, high-fired terracotta, Lokta paper drawings, and Kirat cosmology in Imadol, Lalitpur, Nepal."
         keywords="Sanjay Rai, Sanjay Rai Bantawa, Nepali Sculptor, Nepali Artist, Lalitpur Artist, Imadol Art Studio, Nepal Art Council, Kirat Art, Himalayan Sculpture, Lokta Paper Art, #SanjayRai, #NepaliArt, #ContemporarySculpture, #HimalayanArt"
         canonicalPath="/"

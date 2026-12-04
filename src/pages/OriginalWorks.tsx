@@ -20,7 +20,7 @@ export const OriginalWorks: React.FC = () => {
   return (
     <div className="pt-24 pb-16 sm:pt-36 sm:pb-32 bg-[#FAF8F5] min-h-screen">
       <SEO
-        title="Original Works — Sanjay Rai (Bantawa) | Studio Acquisitions"
+        title="Sanjay Bantawa"
         description="Acquire original artworks, canvases, and studies directly from Sanjay Rai's studio in Imadol, Lalitpur, Nepal. Featuring Mundhum mythology and equine series."
         keywords="Sanjay Rai Original Works, Original Paintings Nepal, Fine Art Acquisitions, Imadol Lalitpur Art Studio, Kirat Art, Himalayan Horses Series, #SanjayRai, #NepaliArt, #StudioAcquisitions"
         canonicalPath="/original-works"

@@ -57,7 +57,7 @@ export const ContactPage: React.FC = () => {
   return (
     <div className="pt-24 pb-16 sm:pt-36 sm:pb-32 bg-[#FAF8F5] min-h-screen">
       <SEO
-        title="Contact Studio & Archive — Sanjay Rai (Bantawa) | Imadol, Lalitpur, Nepal"
+        title="Sanjay Bantawa"
         description="Connect directly with Sanjay Rai's studio archive in Imadol, Lalitpur for artwork acquisitions, museum curation, lectures, or private and public commissions."
         keywords="Contact Sanjay Rai, Sanjay Rai Studio Address, Imadol Lalitpur Artist Contact, WhatsApp Art Inquiry Nepal, Kathmandu Sculptor Studio, #SanjayRaiContact, #ImadolLalitpur"
         canonicalPath="/contact"

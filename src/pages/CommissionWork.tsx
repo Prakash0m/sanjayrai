@@ -170,7 +170,7 @@ export const CommissionWork: React.FC = () => {
   return (
     <div className="pt-24 pb-20 sm:pt-36 sm:pb-32 bg-[#FAF8F5] min-h-screen">
       <SEO
-        title="Commission Public Monuments & Murals — Sanjay Rai (Bantawa) | Architectural Sculpture"
+        title="Sanjay Bantawa"
         description="Commission site-specific civic monuments, architectural terracotta reliefs, and corporate murals by master Nepali sculptor Sanjay Rai. Serving institutions, heritage spaces, and private collectors globally."
         keywords="Commission Sculpture Nepal, Public Monuments Kathmandu, Terracotta Relief Commission, Sanjay Rai Sculptor, Architectural Art Nepal, Civic Sculpture Imadol Lalitpur, #ContemporarySculpture, #PublicArtNepal"
         canonicalPath="/commission"

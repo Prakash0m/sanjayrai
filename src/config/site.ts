@@ -39,7 +39,7 @@ export const siteConfig: SiteConfig = {
   facebookUrl: "https://www.facebook.com/sanjay.bantawa.7",
   studioLocation: "Imadol, Lalitpur, Nepal",
   studioHours: "Sunday – Friday: 10:00 AM – 5:00 PM (NPT)",
-  websiteTitle: "Sanjay Rai (Bantawa) — Sculptor, Painter & Contemporary Nepali Artist",
+  websiteTitle: "Sanjay Bantawa",
   metaDescription: "Official portfolio and archival retrospective of Sanjay Rai (Bantawa). Exploration into modern Nepali sculpture, terracotta, figurative drawings, and philosophical form.",
   stats: [
     { label: "Active Practice", value: "30+ Yrs", sublabel: "1994 — Present" },
