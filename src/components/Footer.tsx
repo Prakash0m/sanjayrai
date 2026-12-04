@@ -21,8 +21,8 @@ export const Footer: React.FC = () => {
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 rounded-full overflow-hidden ring-2 ring-white/20 shadow-sm flex-shrink-0 bg-stone-900">
                 <img
-                  src="/images/artist/avatar.jpg"
-                  alt="Sanjay Rai"
+                  src="/images/artist/avatar-studio.jpg"
+                  alt="Sanjay Bantawa"
                   className="w-full h-full object-cover"
                 />
               </div>

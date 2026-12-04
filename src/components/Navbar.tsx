@@ -55,8 +55,8 @@ export const Navbar: React.FC<NavbarProps> = () => {
             >
               <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden ring-2 ring-stone-200/90 shadow-sm flex-shrink-0 bg-stone-900">
                 <img
-                  src="/images/artist/avatar.jpg"
-                  alt="Sanjay Rai"
+                  src="/images/artist/avatar-studio.jpg"
+                  alt="Sanjay Bantawa"
                   className="w-full h-full object-cover"
                 />
               </div>
