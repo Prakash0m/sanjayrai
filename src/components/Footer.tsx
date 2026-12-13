@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUp, Mail } from 'lucide-react';
 import { siteConfig, getWhatsAppUrl } from '../config/site';
-import { WhatsAppIcon, InstagramIcon, FacebookIcon } from './Icons';
+import { WhatsAppIcon, InstagramIcon, FacebookIcon, YouTubeIcon } from './Icons';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -70,6 +70,17 @@ export const Footer: React.FC = () => {
                 className="w-8 h-8 rounded-full bg-white/10 hover:bg-[#1877F2] flex items-center justify-center text-white transition-colors"
               >
                 <FacebookIcon className="w-4 h-4" />
+              </a>
+
+              <a
+                href={siteConfig.youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube (Sanjay Bantawa)"
+                title="Subscribe on YouTube: https://www.youtube.com/@sanjaybantawa2568"
+                className="w-8 h-8 rounded-full bg-white/10 hover:bg-[#FF0000] flex items-center justify-center text-white transition-colors"
+              >
+                <YouTubeIcon className="w-4 h-4" />
               </a>
 
               <a

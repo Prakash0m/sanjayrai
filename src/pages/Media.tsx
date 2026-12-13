@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { mediaVideos, mediaPublications, monographCatalogue, Artwork } from '../data/portfolio';
 import { SmartImage } from '../components/SmartImage';
 import { ImageLightbox } from '../components/ImageLightbox';
-import { getWhatsAppUrl } from '../config/site';
+import { siteConfig, getWhatsAppUrl } from '../config/site';
 import { WhatsAppIcon, WhatsAppColorIcon, YouTubeColorIcon } from '../components/Icons';
 import { Video, BookOpen, FileText, Download, ExternalLink, Play, Eye, X } from 'lucide-react';
 import { SEO } from '../components/SEO';
@@ -159,18 +159,16 @@ export const Media: React.FC = () => {
                   </button>
 
                   <div className="grid grid-cols-2 sm:flex sm:items-center gap-2.5">
-                    {featuredVideo.youtubeUrl && (
-                      <a
-                        href={featuredVideo.youtubeUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center space-x-2 px-4 py-3 rounded-full bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
-                      >
-                        <YouTubeColorIcon className="w-5 h-5 shrink-0" />
-                        <span>YouTube</span>
-                        <ExternalLink className="w-3 h-3 ml-0.5 opacity-60" />
-                      </a>
-                    )}
+                    <a
+                      href={siteConfig.youtubeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center space-x-2 px-4 py-3 rounded-full bg-red-50 hover:bg-red-100 text-red-700 border border-red-200/80 text-xs font-semibold transition-all hover:scale-105 active:scale-95 text-center"
+                    >
+                      <YouTubeColorIcon className="w-5 h-5 shrink-0" />
+                      <span>YouTube</span>
+                      <ExternalLink className="w-3 h-3 ml-0.5 opacity-60" />
+                    </a>
 
                     <a
                       href={getWhatsAppUrl("Hello Sanjay Rai, I watched your documentary 'Walking with Art' and would like to learn more.")}

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { siteConfig, getWhatsAppUrl } from '../config/site';
-import { WhatsAppIcon, FacebookIcon, InstagramIcon, GmailIcon } from '../components/Icons';
+import { WhatsAppIcon, FacebookIcon, InstagramIcon, GmailIcon, YouTubeColorIcon } from '../components/Icons';
 import { Mail, Phone, MapPin, Check, AlertCircle, Clock } from 'lucide-react';
 import { SEO } from '../components/SEO';
 
@@ -182,7 +182,7 @@ export const ContactPage: React.FC = () => {
               </div>
 
               {/* Social Channels */}
-              <div className="flex items-center space-x-3 pt-3 border-t border-stone-100">
+              <div className="flex flex-wrap items-center gap-3 pt-3 border-t border-stone-100">
                 <a
                   href="https://www.facebook.com/sanjay.bantawa.7"
                   target="_blank"
@@ -191,6 +191,15 @@ export const ContactPage: React.FC = () => {
                 >
                   <FacebookIcon className="w-4 h-4 text-[#1877F2]" />
                   <span>Facebook Profile</span>
+                </a>
+                <a
+                  href={siteConfig.youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center space-x-2 px-3 py-2 rounded-xl bg-red-50 text-red-700 text-xs font-medium hover:bg-red-100 transition-colors"
+                >
+                  <YouTubeColorIcon className="w-4 h-4 shrink-0" />
+                  <span>YouTube</span>
                 </a>
                 <a
                   href={siteConfig.instagramUrl}

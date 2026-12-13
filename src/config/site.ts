@@ -8,6 +8,7 @@ export interface SiteConfig {
   email: string;
   instagramUrl: string;
   facebookUrl: string;
+  youtubeUrl: string;
   studioLocation: string;
   studioHours: string;
   websiteTitle: string;
@@ -37,6 +38,7 @@ export const siteConfig: SiteConfig = {
   email: "sanjaybantawa222@gmail.com",
   instagramUrl: "https://instagram.com/sanjayrai_art",
   facebookUrl: "https://www.facebook.com/sanjay.bantawa.7",
+  youtubeUrl: "https://www.youtube.com/@sanjaybantawa2568",
   studioLocation: "Imadol, Lalitpur, Nepal",
   studioHours: "Sunday – Friday: 10:00 AM – 5:00 PM (NPT)",
   websiteTitle: "Sanjay Bantawa",
