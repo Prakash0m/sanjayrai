@@ -28,11 +28,11 @@ export const Navbar: React.FC<NavbarProps> = () => {
   }, [location.pathname]);
 
   // Exact 5 main navigation items in the required order:
-  // Home | Original Works | Art Commissions| Media | Contact
+  // Home | Original Works | Art Commission | Media | Contact
   const navLinks = [
     { label: 'Home', path: '/' },
     { label: 'Original Works', path: '/original-works' },
-    { label: 'Commission Work', path: '/commission' },
+    { label: 'Art Commission', path: '/commission' },
     { label: 'Media', path: '/media' },
     { label: 'Contact', path: '/contact' },
   ];

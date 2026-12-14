@@ -180,7 +180,7 @@ export const CommissionWork: React.FC = () => {
         {/* PAGE HEADER */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-ink-900 leading-tight">
-            Commission Work
+            Art Commission
           </h1>
 
           <p className="text-sm sm:text-base text-ink-600 max-w-2xl mx-auto font-sans leading-relaxed">

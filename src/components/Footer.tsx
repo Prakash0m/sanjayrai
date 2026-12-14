@@ -111,7 +111,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/commission" className="hover:text-white transition-colors">
-                  Commission Work
+                  Art Commission
                 </Link>
               </li>
               <li>
